@@ -1,0 +1,29 @@
+[project]
+name = "langchain-master"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "piyush jain", email = "piyushj1998@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
+    "langchain>=1.5.2",
+    "langchain-groq>=1.2.1",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.5",
+    "langchain-tavily>=0.2.18",
+    "langsmith>=0.16.2",
+    "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+langchain-master = "langchain_master:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
